@@ -1,0 +1,62 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['"DM Sans Variable"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        mono: ['"DM Sans Variable"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+      },
+      colors: {
+        bg: 'var(--color-bg)',
+        surface: 'var(--color-surface)',
+        'surface-muted': 'var(--color-surface-muted)',
+        border: 'var(--color-border)',
+        'border-strong': 'var(--color-border-strong)',
+        text: 'var(--color-text)',
+        'text-secondary': 'var(--color-text-secondary)',
+        'text-muted': 'var(--color-text-muted)',
+        primary: 'var(--color-primary)',
+        'primary-hover': 'var(--color-primary-hover)',
+        'primary-soft': 'var(--color-accent-soft)',
+        'primary-border': 'var(--color-accent-border)',
+        brand: 'var(--color-accent)',
+        'brand-hover': 'var(--color-accent-hover)',
+        'brand-soft': 'var(--color-accent-soft)',
+        'brand-border': 'var(--color-accent-border)',
+        focus: 'var(--color-focus)',
+        success: 'var(--color-success)',
+        warning: 'var(--color-warning)',
+        danger: 'var(--color-danger)',
+        info: 'var(--color-info)',
+
+        // Compatibility aliases
+        canvas: 'var(--color-bg)',
+        subtle: 'var(--color-surface-muted)',
+        line: 'var(--color-border)',
+        'line-strong': 'var(--color-border-strong)',
+        ink: 'var(--color-text)',
+        'ink-secondary': 'var(--color-text-secondary)',
+        'ink-muted': 'var(--color-text-muted)',
+        accent: 'var(--color-accent)',
+        'accent-hover': 'var(--color-accent-hover)',
+        'accent-soft': 'var(--color-accent-soft)',
+        'accent-border': 'var(--color-accent-border)',
+      },
+      borderRadius: {
+        xs: '4px',
+        sm: '5px',
+        md: '6px',
+        lg: '8px',
+        xl: '10px',
+      },
+      boxShadow: {
+        popover: '0 8px 24px rgba(17, 18, 20, 0.08), 0 1px 3px rgba(17, 18, 20, 0.05)',
+        modal: '0 20px 56px rgba(17, 18, 20, 0.16), 0 2px 8px rgba(17, 18, 20, 0.06)',
+        sheet: '0 -6px 24px rgba(17, 18, 20, 0.10)',
+        float: '0 2px 8px rgba(17, 18, 20, 0.08)',
+      },
+    },
+  },
+  plugins: [],
+};

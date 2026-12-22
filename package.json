@@ -1,0 +1,39 @@
+{
+  "name": "tekkali-urban-ops",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node ./node_modules/esbuild/bin/esbuild tests/domain.test.ts tests/ai.test.ts --bundle --platform=node --format=esm --out-extension:.js=.mjs --outdir=tests/.out && node --test tests/.out/domain.test.mjs tests/.out/ai.test.mjs",
+    "test:database": "node tests/support.database.cjs",
+    "test:browser": "node tests/auth.browser.cjs && node tests/support.browser.cjs && node tests/dispatch.browser.cjs",
+    "test:all": "npm test && npm run typecheck && npm run build && npm run test:database && npm run test:browser"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "@types/leaflet.markercluster": "^1.5.6",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^2.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/leaflet": "^1.9.14",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "playwright-core": "^1.66.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5"
+  }
+}
